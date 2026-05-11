@@ -345,7 +345,7 @@ Pistes d'évolution identifiées pour le projet :
 Mulhouse, France
 
 **Contact :**
-- Email : rigalrigal2014@outlook.fr
+- Email : rigalbruno30@gmail.com
 - GitHub : github.com/rigal
 
 
